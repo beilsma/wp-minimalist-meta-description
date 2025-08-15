@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Minimalist Meta Description 1.0\n"
+"POT-Creation-Date: 2025-08-15 00:00+0000\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Search Engine Description"
+msgstr "Descrição para motores de busca"
+
+msgid "Description for search engines:"
+msgstr "Descrição para motores de busca:"
